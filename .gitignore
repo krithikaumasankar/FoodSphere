@@ -1,0 +1,11 @@
+# Compiled files
+*.exe
+*.o
+*.out
+
+# Generated order records
+orders.txt
+
+# IDE files
+.vscode/
+.idea/
