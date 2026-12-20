@@ -1,10 +1,11 @@
 # 🍽️ FoodSphere
-
 ### Online Food Ordering System Using C
 
-\<p align="center">   A Console-Based Food Ordering Application   \<br>   \<i>Making food ordering simple, organized, and convenient.\</i> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c](https://img.shields.io/badge/Language-C-blue?style=for-the-badge\&logo=c)" alt="C Language">   \<img src="[https://img.shields.io/badge/Project-Mini%20Project-orange?style=for-the-badge](https://img.shields.io/badge/Project-Mini%20Project-orange?style=for-the-badge)" alt="Mini Project">   \<img src="[https://img.shields.io/badge/Platform-Console%20Application-lightgrey?style=for-the-badge](https://img.shields.io/badge/Platform-Console%20Application-lightgrey?style=for-the-badge)" alt="Console Application"> \</p>
+<p align="center">
+  A Console-Based Food Ordering Application
+  <br>
+  <i>Making food ordering simple, organized, and convenient.</i>
+</p>
 
 ---
 
@@ -12,36 +13,34 @@
 
 **FoodSphere** is a console-based Online Food Ordering System developed using the C programming language as a First Semester Mini Project.
 
-The application provides a simple and interactive food ordering experience where users can verify their login through a simulated OTP, select a hotel, explore different food categories, choose food items, specify quantities, and generate their final bill.
+The application provides a simple food ordering experience where users can verify their login through a simulated OTP, select a hotel, explore different food categories, choose food items, specify quantities, and generate their final bill.
 
-The project demonstrates the practical implementation of fundamental C programming concepts, including structures, arrays, functions, conditional statements, pointers, and file handling.
+This project demonstrates the practical implementation of fundamental C programming concepts along with file handling.
 
 ## ✨ Key Features
 
-- **OTP-Based Login:** Simulated OTP generation and verification for user authentication.
-- **Hotel Selection:** Choose from five available hotels.
-- **Multiple Food Categories:** Explore Vegetarian, Non-Vegetarian, Both, Snacks, and Others.
-- **Interactive Food Menus:** Browse food items along with their respective prices.
-- **Order Management:** Select multiple food items and specify the required quantities.
-- **Automated Billing:** Calculate the total order amount automatically.
-- **GST Calculation:** Apply 5% GST to the order subtotal.
-- **Delivery Estimation:** Display an estimated delivery time.
-- **File Handling:** Store order information in a text file for future reference.
+- 🔐 **OTP-Based Login** – Simulated OTP generation and verification.
+- 🏨 **Hotel Selection** – Choose from five available hotels.
+- 🍱 **Multiple Food Categories** – Vegetarian, Non-Vegetarian, Both, Snacks, and Others.
+- 📋 **Interactive Menus** – Browse food items and their respective prices.
+- 🛒 **Order Management** – Select food items and specify quantities.
+- 🧾 **Automated Billing** – Calculate the total order amount.
+- 💰 **GST Calculation** – Apply 5% GST to the subtotal.
+- 🚚 **Delivery Estimation** – Display estimated delivery time.
+- 📁 **File Handling** – Store order information in a text file.
 
 ## 🛠️ Technologies & Concepts
 
-| Category             | Technologies                                |
-| -------------------- | ------------------------------------------- |
-| Programming Language | C                                           |
-| Compiler             | GCC                                         |
-| Data Organization    | Structures and Arrays                       |
+| Category | Technologies |
+|---|---|
+| Programming Language | C |
+| Compiler | GCC |
+| Data Organization | Structures and Arrays |
 | Programming Concepts | Functions, Pointers, Conditional Statements |
-| File Management      | File Handling                               |
-| Standard Libraries   | stdio.h, stdlib.h, string.h, time.h         |
+| File Management | File Handling |
+| Standard Libraries | stdio.h, stdlib.h, string.h, time.h |
 
 ## ⚙️ Getting Started
-
-Follow these instructions to download, compile, and execute FoodSphere on your local machine.
 
 ### Prerequisites
 
@@ -62,8 +61,16 @@ cd FoodSphere
 
 ### 3. Compile the Program
 
+**Windows:**
+
 ```bash
 gcc -std=c11 -Wall -Wextra food_ordering.c -o food_ordering.exe
+```
+
+**Linux / macOS:**
+
+```bash
+gcc -std=c11 -Wall -Wextra food_ordering.c -o food_ordering
 ```
 
 ### 4. Execute the Application
@@ -77,7 +84,6 @@ food_ordering.exe
 **Linux / macOS:**
 
 ```bash
-gcc -std=c11 -Wall -Wextra food_ordering.c -o food_ordering
 ./food_ordering
 ```
 
@@ -118,28 +124,28 @@ Through this project, we gained practical experience in:
 - Organizing data using structures and arrays.
 - Developing modular programs using functions.
 - Implementing menu-driven applications.
-- Performing calculations and processing user input.
+- Processing user input and performing calculations.
 - Managing files using C file-handling operations.
-- Understanding the development of a simple real-world application.
+- Developing a simple real-world console application.
 
 ## 👥 Team Members
 
 This project was collaboratively developed by:
 
-| S. No. | Team Member  |
-| ------ | ------------ |
-| 1      | U. Krithika  |
-| 2      | R. Lakshana  |
-| 3      | G. Madhumita |
+| S. No. | Team Member |
+|:---:|---|
+| 1 | U. Krithika |
+| 2 | R. Lakshana |
+| 3 | G. Madhumita |
 
 ## 🎓 Academic Information
 
-| Detail               | Description                         |
-| -------------------- | ----------------------------------- |
-| Project Name         | FoodSphere                          |
-| Project Title        | Online Food Ordering System Using C |
-| Project Type         | First Semester Mini Project         |
-| Programming Language | C                                   |
+| Detail | Description |
+|---|---|
+| Project Name | FoodSphere |
+| Project Title | Online Food Ordering System Using C |
+| Project Type | First Semester Mini Project |
+| Programming Language | C |
 
 ## 📝 Note
 
@@ -149,10 +155,10 @@ This project was collaboratively developed by:
 
 ---
 
-\<p align="center">
-&#x20; \<b>FoodSphere\</b>
-&#x20; \<br>
-&#x20; \<i>A First Semester Mini Project developed using C Programming.\</i>
-&#x20; \<br>\<br>
-&#x20; Made with ❤️ by Team FoodSphere
-\</p>
+<p align="center">
+  **FoodSphere**
+  <br>
+  A First Semester Mini Project developed using C Programming.
+  <br><br>
+  Made with ❤️ by Team FoodSphere
+</p>
